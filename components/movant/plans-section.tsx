@@ -30,8 +30,8 @@ const plans: Plan[] = [
       '1 vehículo',
       'Mantenimientos, repostajes, gastos y documentos',
       'Avisos y notificaciones con la app cerrada',
-      'Neumáticos: 1 juego por vehículo, con medida, DOT y km',
       'Escáner de documentos: 3 lecturas al mes',
+      'Neumáticos: 1 juego por vehículo, con medida, DOT y km',
       'Exportar tus datos a Excel',
     ],
   },
@@ -43,7 +43,7 @@ const plans: Plan[] = [
     price: '2,99 €/mes',
     priceNote: 'o 19,99 € al año',
     intro: 'Para quien tiene más de un vehículo o quiere compartirlo.',
-    items: ['Todo lo de Free', 'Hasta 5 vehículos', 'Varios juegos de neumáticos (verano, invierno…) y permuta con aviso', 'Escáner de documentos: hasta 100 lecturas al mes', 'Transferir un vehículo a otra persona con un código QR', 'Comparte un vehículo con otra persona (tu pareja, tu familia o tu taller)', 'Ordena tus vehículos a tu gusto'],
+    items: ['Todo lo de Free', 'Hasta 5 vehículos', 'Escáner de documentos: hasta 100 lecturas al mes', 'Transferir un vehículo a otra persona con un código QR', 'Comparte un vehículo con otra persona (tu pareja, tu familia o tu taller)', 'Varios juegos de neumáticos (verano, invierno…) y permuta con aviso', 'Ordena tus vehículos a tu gusto'],
   },
   {
     id: 'flotas',
