@@ -40,8 +40,10 @@ export default function Condiciones() {
 
       <h2>Planes y límites</h2>
       <p>
-        El plan Free es gratuito e incluye un vehículo, 3 lecturas del escáner al mes y 25 MB de adjuntos. El plan Premium
-        aún no está disponible; cuando lo esté, su precio y sus condiciones se mostrarán antes de contratarlo. Los
+        El plan Free es gratuito e incluye un vehículo, un juego de neumáticos por vehículo (los que ya no uses se conservan
+        en el historial), 3 lecturas del escáner al mes y 25 MB de adjuntos. El plan Premium aún no está disponible; con él
+        podrás, además, guardar varios juegos de neumáticos por vehículo (por ejemplo, verano e invierno) y usar la permuta
+        con aviso. Cuando esté disponible, su precio y sus condiciones se mostrarán antes de contratarlo. Los
         límites de cada plan pueden cambiar, pero si los reducimos no borraremos nada de lo que ya tengas guardado.
       </p>
 
