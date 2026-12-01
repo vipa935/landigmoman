@@ -15,10 +15,10 @@ export const OWNER = {
   address: '',
 }
 
-export const LAST_UPDATE = '23 de noviembre de 2026'
+export const LAST_UPDATE = '30 de noviembre de 2026'
 
 // Fecha de las condiciones de uso (se cambia aparte de la de la política de privacidad)
-export const TERMS_UPDATE = '21 de noviembre de 2026'
+export const TERMS_UPDATE = '30 de noviembre de 2026'
 
 // Proyecto de Supabase al que la web envía el «Me interesa» (solo puede llamar a una función que añade el correo).
 // La clave «anon» es pública por diseño (es la misma que lleva la app dentro): no da acceso a ningún dato.
