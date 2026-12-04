@@ -77,6 +77,16 @@ export default function Privacidad() {
         dirección IP de tu dispositivo.
       </p>
 
+      <h2>Enlaces de afiliado</h2>
+      <p>
+        En la tarjeta de Neumáticos, el botón «Ver precios» lleva a la tienda neumaticos-online.es con la medida de tus
+        neumáticos. Es un enlace de afiliado de la red Awin: si compras después, Moman puede recibir una comisión, sin
+        coste adicional para ti. Al tocarlo sales de la app y pasas por Awin a la tienda; ellos pueden ver la dirección
+        IP de tu dispositivo y usar cookies para registrar la venta, según sus propias políticas. En el enlace solo
+        incluimos la medida del neumático y una referencia interna que indica que el clic viene de Moman: no incluimos
+        tu cuenta, tu correo ni los datos de tu vehículo, y no recibimos tus datos de compra.
+      </p>
+
       <h2>Con quién compartimos los datos</h2>
       <ul>
         <li><strong>Supabase:</strong> base de datos, autenticación y almacenamiento de archivos. {SUPABASE_REGION ? ` Región del proyecto: ${SUPABASE_REGION}.` : ''}</li>
@@ -86,8 +96,9 @@ export default function Privacidad() {
         <li><strong>Anthropic:</strong> lectura de documentos con el escáner (solo cuando lo usas).</li>
         <li><strong>Servicios de notificaciones push</strong> del navegador o del sistema (por ejemplo Google, Mozilla o Apple), solo si activas las notificaciones.</li>
         <li><strong>Wikimedia:</strong> imágenes orientativas.</li>
+        <li><strong>Awin y neumaticos-online.es:</strong> solo si pulsas el botón «Ver precios» de la tarjeta de Neumáticos (ver «Enlaces de afiliado»).</li>
       </ul>
-      <p>No vendemos tus datos ni mostramos publicidad.</p>
+      <p>No vendemos tus datos ni mostramos anuncios dentro de la app. El único contenido comercial es el enlace «Ver precios», que solo se abre si lo pulsas.</p>
 
       <h2>Para qué y con qué base</h2>
       <p>
