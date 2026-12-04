@@ -15,7 +15,7 @@ export const OWNER = {
   address: '',
 }
 
-export const LAST_UPDATE = '2 de diciembre de 2026'
+export const LAST_UPDATE = '3 de diciembre de 2026'
 
 // Fecha de las condiciones de uso (se cambia aparte de la de la política de privacidad)
 export const TERMS_UPDATE = '30 de noviembre de 2026'
