@@ -93,6 +93,15 @@ export default function Condiciones() {
         taller ni los plazos oficiales. Revisa siempre los datos importantes, como las fechas de vencimiento.
       </p>
 
+      <h2>Enlaces a tiendas</h2>
+      <p>
+        Moman puede incluir enlaces a tiendas de terceros, por ahora neumaticos-online.es desde la tarjeta de
+        Neumáticos. Son enlaces de afiliado: si compras, Moman puede recibir una comisión, sin coste adicional para ti.
+        No vendemos esos productos ni intervenimos en la compra: los precios, la disponibilidad, los envíos, las
+        garantías y la atención son responsabilidad de la tienda y se rigen por sus propias condiciones. Comprueba
+        siempre en la tienda que la medida y las características son las que necesita tu vehículo.
+      </p>
+
       <h2>Disponibilidad y copia de tus datos</h2>
       <p>
         Procuramos que Moman funcione de forma continua, pero no podemos garantizar que no haya interrupciones o errores.
