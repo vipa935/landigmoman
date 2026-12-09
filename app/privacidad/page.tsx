@@ -77,6 +77,19 @@ export default function Privacidad() {
         dirección IP de tu dispositivo.
       </p>
 
+      <h2>Conexión con agentes de IA</h2>
+      <p>
+        En Ajustes → Agente de IA puedes crear una clave para conectar un agente de inteligencia artificial que elijas
+        (por ejemplo Muse, de Meta) y que anote repostajes, mantenimientos y estacionamientos en tus vehículos. Con esa
+        clave, el agente puede ver tus vehículos, sus últimos registros y tus categorías, y anotar datos nuevos. Solo
+        puede acceder a tus propios vehículos. No creamos ninguna clave si tú no lo haces. Lo que le digas al agente y
+        los datos que reciba de Moman pasan por el servicio de ese agente, que los trata según su propia política:
+        elige uno de confianza. De cada clave guardamos solo una huella cifrada (no la clave), su nombre y la fecha de
+        último uso, y un registro de las acciones del agente (qué herramienta usó y un resumen corto) que ves en
+        Ajustes y se borra a los 30 días. Los registros que anota el agente quedan marcados como tales. Puedes revocar la
+        clave cuando quieras y el agente deja de tener acceso al instante.
+      </p>
+
       <h2>Enlaces de afiliado</h2>
       <p>
         En la tarjeta de Neumáticos, el botón «Ver precios» lleva a la tienda neumaticos-online.es con la medida de tus
@@ -96,6 +109,7 @@ export default function Privacidad() {
         <li><strong>Anthropic:</strong> lectura de documentos con el escáner (solo cuando lo usas).</li>
         <li><strong>Servicios de notificaciones push</strong> del navegador o del sistema (por ejemplo Google, Mozilla o Apple), solo si activas las notificaciones.</li>
         <li><strong>Wikimedia:</strong> imágenes orientativas.</li>
+        <li><strong>Tu agente de IA (por ejemplo Muse):</strong> solo si tú creas una clave y se la das (ver «Conexión con agentes de IA»).</li>
         <li><strong>Awin y neumaticos-online.es:</strong> solo si pulsas el botón «Ver precios» de la tarjeta de Neumáticos (ver «Enlaces de afiliado»).</li>
       </ul>
       <p>No vendemos tus datos ni mostramos anuncios dentro de la app. El único contenido comercial es el enlace «Ver precios», que solo se abre si lo pulsas.</p>
