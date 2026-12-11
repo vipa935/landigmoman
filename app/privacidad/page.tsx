@@ -80,8 +80,9 @@ export default function Privacidad() {
       <h2>Conexión con agentes de IA</h2>
       <p>
         En Ajustes → Agente de IA puedes crear una clave para conectar un agente de inteligencia artificial que elijas
-        (por ejemplo Muse, de Meta) y que anote repostajes, mantenimientos y estacionamientos en tus vehículos. Con esa
-        clave, el agente puede ver tus vehículos, sus últimos registros y tus categorías, y anotar datos nuevos. Solo
+        (por ejemplo Muse, de Meta) y que anote y corrija repostajes, mantenimientos y estacionamientos en tus vehículos. Con esa
+        clave, el agente puede ver tus vehículos, sus últimos registros y tus categorías, anotar datos nuevos y corregir
+        los que ya has guardado (no puede borrarlos). Solo
         puede acceder a tus propios vehículos. No creamos ninguna clave si tú no lo haces. Lo que le digas al agente y
         los datos que reciba de Moman pasan por el servicio de ese agente, que los trata según su propia política:
         elige uno de confianza. De cada clave guardamos solo una huella cifrada (no la clave), su nombre y la fecha de
